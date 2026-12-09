@@ -1,0 +1,7 @@
+# Bases e arquivos gerados
+Pasta2.xlsx
+PCM_Dashboard.xlsx
+__pycache__/
+*.pyc
+.venv/
+venv/
